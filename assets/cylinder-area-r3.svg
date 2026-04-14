@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 9225.09 9329.99" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<clipPath id="TextBounds">
+<rect height="1467.74" transform="matrix(0.352734 -0 -0 0.352734 -1824.46 60.5625)" width="495.671" x="5172.34" y="-171.695"/>
+</clipPath>
+<clipPath id="TextBounds_2">
+<rect height="1467.74" transform="matrix(0.352734 -0 -0 0.352734 -3031.05 -1510.36)" width="796.851" x="8593.02" y="4281.88"/>
+</clipPath>
+</defs>
+<clipPath id="ArtboardFrame">
+<rect height="9329.99" width="9225.09" x="0" y="0"/>
+</clipPath>
+<g clip-path="url(#ArtboardFrame)" id="Layer_x0020_1" vectornator:layerName="Layer_x0020_1">
+<path d="M68.04 1408.99L8363.25 1408.99L8363.25 1408.99L8363.25 8238.51L8363.25 8238.51L68.04 8238.51L68.04 8238.51L68.04 1408.99L68.04 1408.99Z" fill="#c8d4e9" fill-rule="evenodd" opacity="1" stroke="none"/>
+<path d="M221.13 7869.96C705.915 7319.97 2341.71 6937.24 4212.81 6937.24C6381.59 6937.24 8181.81 7447.55 8334.9 8108.1" fill="none" opacity="1" stroke="#000000" stroke-dasharray="200.0" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="54.6696"/>
+<g opacity="1">
+<path d="M8363.25 8187.48C8357.58 8779.99 6503.49 9261.94 4215.64 9261.94C1924.96 9261.94 68.04 8779.99 68.04 8184.64L8363.25 8187.48ZM99.225 1145.34L68.04 8198.82L99.225 1145.34ZM8363.25 1145.34L8363.25 8198.82L8363.25 1145.34ZM8363.25 1145.34C8363.25 1740.69 6511.99 2222.64 4229.82 2222.64C2106.41 2222.64 357.21 1803.06 124.74 1267.24C107.73 1227.56 99.225 1185.03 99.225 1145.34C99.225 549.99 1950.48 68.04 4229.82 68.04C6511.99 68.04 8363.25 549.99 8363.25 1145.34Z" fill="#c8d4e9" fill-rule="evenodd" opacity="1" stroke="none"/>
+<path d="M8363.25 8187.48C8357.58 8779.99 6503.49 9261.94 4215.64 9261.94C1924.96 9261.94 68.04 8779.99 68.04 8184.64M99.225 1145.34L68.04 8198.82M8363.25 1145.34L8363.25 8198.82M8363.25 1145.34C8363.25 1740.69 6511.99 2222.64 4229.82 2222.64C2106.41 2222.64 357.21 1803.06 124.74 1267.24C107.73 1227.56 99.225 1185.03 99.225 1145.34C99.225 549.99 1950.48 68.04 4229.82 68.04C6511.99 68.04 8363.25 549.99 8363.25 1145.34Z" fill="none" opacity="1" stroke="#000000" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="136.674"/>
+</g>
+<path d="M4232.65 1097.14L8385.93 1097.14L8385.93 1151.01L4232.65 1151.01L4232.65 1097.14ZM4337.55 1233.22L4127.76 1233.22L4127.76 1014.93L4337.55 1014.93L4337.55 1233.22Z" fill="#000000" fill-rule="nonzero" opacity="1" stroke="none"/>
+<text clip-path="url(#TextBounds)" fill="#000000" font-family="Arial" font-size="450" opacity="1" stroke="none" text-anchor="start" transform="matrix(2.835 0 0 2.835 5172.34 -171.695)" vectornator:width="174.84" x="0" y="0">
+<tspan textLength="149.854" x="0" y="407">r</tspan>
+</text>
+<text clip-path="url(#TextBounds_2)" fill="#000000" font-family="Arial" font-size="450" opacity="1" stroke="none" text-anchor="start" transform="matrix(2.835 0 0 2.835 8593.02 4281.88)" vectornator:width="281.076" x="0" y="0">
+<tspan textLength="250.269" x="0" y="407">h</tspan>
+</text>
+</g>
+</svg>
